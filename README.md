@@ -79,3 +79,8 @@ See [VPS for your own VPN](https://phantomvps.com/vpn-vps?ref=github).
 MIT
 
 Related: [server-install-scripts](https://github.com/phantomvps/server-install-scripts) has more tested setup scripts and ready apps for Ubuntu and Debian; guides at [phantomvps.com/blog](https://phantomvps.com/blog?ref=github).
+
+## Docs and mirrors
+
+- Docs: [WireGuard ready app docs](https://phantomvps.com/docs/app-wireguard?ref=github)
+- Primary repository: [GitHub](https://github.com/phantomvps/wireguard-vps). Read-only mirror: [GitLab](https://gitlab.com/phantomvps/wireguard-vps), synced daily. Please open issues and pull requests on GitHub.
