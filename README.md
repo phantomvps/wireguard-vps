@@ -77,3 +77,5 @@ See [VPS for your own VPN](https://phantomvps.com/vpn-vps?ref=github).
 ## License
 
 MIT
+
+Related: [server-install-scripts](https://github.com/phantomvps/server-install-scripts) has more tested setup scripts and ready apps for Ubuntu and Debian; guides at [phantomvps.com/blog](https://phantomvps.com/blog?ref=github).
